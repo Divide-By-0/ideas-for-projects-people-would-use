@@ -105,3 +105,10 @@ Inspired by https://www.joinleelo.com/blog/how-we-came-up-with-the-name-leelo </
 **Completed by**: Aditya Saravana </br>
 **Github Repo**: [github.com/adityasaravana/Pitchpin](https://github.com/adityasaravana/Pitchpin)<br>
 **Website Link**: <a href="https://adityasaravana.github.io/pitchpin-site/">Pitchpin</a>
+
+### Allergy Atlas
+
+**Bounty Prompt**: Dishes likely to have Allergens: Search portal where you put in a dish and it says what percent of online recipes of that dish have nuts, maybe by country too. Done by scraping recipes by the country of origin to determine what to avoid when allergic people eat that cuisine and create an intuition about what allergens and what restaurant dishes to avoid for a certain culture. </br>
+**Completed by**: Benjamin Albert </br>
+**Github Repo**: https://github.com/BenjaminAlbert387/allergy-atlas </br>
+**Website Link**: <a href="https://benjaminalbert387.github.io/allergy-atlas/">Allergy Atlas</a>
